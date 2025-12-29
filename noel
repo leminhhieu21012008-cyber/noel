@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giáng Sinh An Lành</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #0b3d2e, #0f5c42);
+            color: #fff;
+            text-align: center;
+        }
+        header {
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 20px;
+        }
+        .tree {
+            margin: 40px auto;
+            width: 0;
+            height: 0;
+            border-left: 120px solid transparent;
+            border-right: 120px solid transparent;
+            border-bottom: 200px solid #0f8f5a;
+            position: relative;
+        }
+        .tree::before {
+            content: "";
+            position: absolute;
+            top: 60px;
+            left: -90px;
+            border-left: 90px solid transparent;
+            border-right: 90px solid transparent;
+            border-bottom: 150px solid #12a86b;
+        }
+        .tree::after {
+            content: "";
+            position: absolute;
+            top: 120px;
+            left: -60px;
+            border-left: 60px solid transparent;
+            border-right: 60px solid transparent;
+            border-bottom: 100px solid #17c47a;
+        }
+        .star {
+            position: absolute;
+            top: -40px;
+            left: -20px;
+            font-size: 40px;
+            color: gold;
+        }
+        .trunk {
+            width: 50px;
+            height: 60px;
+            background: #6b3e26;
+            margin: 0 auto;
+        }
+        .gifts {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .gift {
+            width: 80px;
+            height: 80px;
+            background: red;
+            position: relative;
+            border-radius: 6px;
+        }
+        .gift::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 15px;
+            background: gold;
+            top: 32px;
+        }
+        .gift::after {
+            content: "";
+            position: absolute;
+            width: 15px;
+            height: 100%;
+            background: gold;
+            left: 32px;
+        }
+        footer {
+            padding: 30px;
+            background: rgba(0,0,0,0.2);
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎄 Merry Christmas 🎄</h1>
+        <p>Chúc bạn một mùa Giáng Sinh an lành, ấm áp và hạnh phúc!</p>
+    </header>
+
+    <div class="tree">
+        <div class="star">⭐</div>
+    </div>
+    <div class="trunk"></div>
+
+    <div class="gifts">
+        <div class="gift"></div>
+        <div class="gift" style="background: #1e90ff"></div>
+        <div class="gift" style="background: #ff69b4"></div>
+    </div>
+
+    <footer>
+        🎁 Giáng Sinh yêu thương – Năm mới an khang 🎁<br>
+        © 2025 Noel với HTML & CSS
+    </footer>
+</body>
+</html>
